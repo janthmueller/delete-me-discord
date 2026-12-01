@@ -1,5 +1,5 @@
 overrides:
-  postcss: 8.5.33
+  postcss: 8.5.34
 
 allowBuilds:
   esbuild: true
